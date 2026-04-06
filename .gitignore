@@ -1,0 +1,30 @@
+# Fintara Distribution Repository Gitignore
+# This repository is only for APK distribution and documentation.
+
+# Ignore all source code and project files
+android/
+ios/
+lib/
+test/
+web/
+linux/
+macos/
+windows/
+.dart_tool/
+.idea/
+.vscode/
+build/
+*.dart
+*.yaml
+*.lock
+*.py
+*.txt
+*.png
+*.jpg
+*.xml
+*.gradle
+*.properties
+
+# Ensure README and .gitignore are kept
+!README.md
+!.gitignore
