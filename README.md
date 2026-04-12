@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Vikesh46pal/fintara/main/assets/images/fintaara_f_logo.png" alt="Fintaara Logo" width="100"/>
+<img src="https://raw.githubusercontent.com/Vikesh46pal/fintara/main/assets/images/fintaara_f_logo.png" alt="Fintara Logo" width="100"/>
 
 # Fintara — Smart Expense & Voice-Enabled Financial Analyst
 
